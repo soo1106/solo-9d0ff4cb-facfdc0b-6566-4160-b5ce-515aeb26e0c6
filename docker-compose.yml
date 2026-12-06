@@ -1,0 +1,7 @@
+services:
+  precopy-drill:
+    build: .
+    container_name: precopy-drill
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
